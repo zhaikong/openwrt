@@ -9,6 +9,7 @@
 
 from __future__ import print_function
 
+import utils.session
 import sys
 import os
 import re

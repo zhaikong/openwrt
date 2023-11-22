@@ -32,4 +32,5 @@ git-src
 .project
 .cproject
 .ccache
-.vscode*
+config.bat
+node_modules
